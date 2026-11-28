@@ -2,14 +2,12 @@
 
 Archives of one person's writing that you can ask questions in plain language. The answer quotes the writing and names the book and chapter.
 
-![Asking the Ida B. Wells Living Archive about lynching statistics](assets/ida-archive.gif)
+![Searching the Marcus Garvey Living Archive](assets/garvey-sam.gif)
 
-Try them:
-- [The Ida B. Wells Living Archive](https://ida-b-wells-living-archive.vercel.app): five of her public-domain works, 1892 to 1920. Quote checking is live here.
-- [The Du Bois Living Archive](https://dubois-living-archive.vercel.app): W.E.B. Du Bois's public-domain writing and the 1900 Paris data plates. Quote checking is built and coming soon.
+The archives:
 - [The Marcus Garvey Living Archive](https://garvey.radicalimagination.xyz/sam), made with the Black Star Archive: a search of Garvey's own words.
-
-There's also a [30-second demo video](https://radicalimagination.xyz/demos/living-archives.mp4), silent with captions.
+- The Ida B. Wells Living Archive: five of her public-domain works, 1892 to 1920. Offline while every quotation is re-read from her published writing and a community consultation happens.
+- The Du Bois Living Archive: W.E.B. Du Bois's public-domain writing and the 1900 Paris data plates. Paused until we can fund the archival work it needs.
 
 ## How it works
 
@@ -20,7 +18,7 @@ There's also a [30-second demo video](https://radicalimagination.xyz/demos/livin
 
 ## Why there's a checker
 
-We tested our archives with 54 questions like the ones visitors ask: slang, words whose meaning has changed, and ideas a writer practiced without naming them. The early versions failed in specific ways. One quoted other writers as if they were the person the archive is about. The checks above came out of those failures, and people still review the archives.
+We tested our archives with 54 questions like the ones visitors ask: slang, words whose meaning has changed, and ideas a writer practiced without naming them. The early versions failed in specific ways. One quoted other writers as if they were the person the archive is about. The checks above came out of those failures, and people still review the archives. In November 2026 a review found quotes on the Wells and Du Bois sites that are not in the works they credit, so both are offline until that work is done.
 
 ## How it's built
 
